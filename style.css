@@ -1,0 +1,58 @@
+body {
+    max-block-size: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: hsl(38, 48%, 67%);
+}
+
+#calculatorBody {
+    background-color: hsl(0, 0%, 0%);
+    padding: 40px 20px;
+    border-radius: 50px;
+    max-inline-size: 450px;
+    max-block-size: auto;
+}
+
+#myBtns {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    row-gap: 10px;
+    column-gap: 10px;
+    grid-template-areas: 
+    "box-1 box-2 box-3 box-4"
+    "box-5 box-6 box-7 box-8"
+    "box-9 box-10 box-11 box-12"
+    "box-13 box-14 box-15 box-16";
+}
+
+.myBtn {
+    background-color: hsl(0, 0%, 50%);
+    padding: 40px;
+    border-radius: 7%;
+    font-size: 30px;
+    color: hsl(0, 0%, 100%);
+    text-align: center;
+}
+
+#myDisplay {
+    background-color: hsl(0, 0%, 100%);
+    text-align: right;
+    font-size: 30px;
+    padding: 20px 10px;
+}
+
+#clearBtn, 
+#equalsBtn, 
+.operator{
+    background-color: orange;
+}
+
+.myBtn:active {
+    background-color: hsl(0, 1%, 64%);
+}
+
+.operator:active {
+    background-color: hsl(39, 80%, 73%);
+}
